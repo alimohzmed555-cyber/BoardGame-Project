@@ -140,6 +140,18 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="BoardGame-Project.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="XO_Game.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BoardGame_Framework.h" />
+    <ClInclude Include="XO_Game.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
+    <None Include="BoardGame-Project.slnx" />
+    <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
