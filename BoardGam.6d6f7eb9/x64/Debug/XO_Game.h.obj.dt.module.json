@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "BoardGam.6d6f7eb9\\x64\\Debug\\XO_Game.obj",
+            "outputs": [
+                "BoardGam.6d6f7eb9\\x64\\Debug\\XO_Game.h.obj.dt.module.json",
+                "BoardGam.6d6f7eb9\\x64\\Debug\\XO_Game.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
