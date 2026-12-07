@@ -1,0 +1,6 @@
+*.obj
+*.out
+.vscode/
+.vs/
+build/
+cmake-build-debug/
