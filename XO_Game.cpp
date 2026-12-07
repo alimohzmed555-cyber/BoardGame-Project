@@ -139,8 +139,7 @@ std::optional<bgf::Move<char>> XOMinimaxPlayer::choose_move() {
 
 // ==================== XOConsoleUI ====================
 
-XOConsoleUI::XOConsoleUI()
-    : bgf::ConsoleUI<char>(3) {
+XOConsoleUI::XOConsoleUI() : bgf::ConsoleUI<char>(3) {
 }
 
 std::array<std::shared_ptr<bgf::Player<char>>, 2> XOConsoleUI::setup_players() {

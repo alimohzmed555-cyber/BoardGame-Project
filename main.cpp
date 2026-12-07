@@ -1,5 +1,6 @@
 #include "BoardGame_Framework.h"
 #include "XO_Game.h"
+#include "Numerical_Game.h"
 #include <iostream>
 
 void play_xo() {
@@ -11,12 +12,22 @@ void play_xo() {
     game.run();
 }
 
+void play_numerical() {
+	auto board = make_shared<NumericalBoard>();
+	auto ui = make_shared<NumericalConsoleUI>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<int> game(board, players, ui);
+	game.run();
+}
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
             << "   FCAI Board Games Menu\n"
             << "==============================\n"
             << "1. Classic X-O (3x3)\n"
+			<< "2. Numerical Tic-Tac-Toe\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -33,7 +44,9 @@ int main() {
         case 1:
             play_xo();
             break;
-        default:
+		case 2:
+			play_numerical();
+		default:
             std::cout << "Invalid choice. Try again.\n";
             break;
         }
