@@ -1,19 +1,10 @@
 #include "BoardGame_Framework.h"
-#include "XO_Game.h"
 #include "Numerical_Game.h"
+#include "obstcale.h"
 #include <iostream>
 #include <limits>
 #include <memory>
-
-void play_xo() {
-	auto ui = std::make_shared<XOConsoleUI>();
-	auto board = std::make_shared<XOBoard>();
-	auto players = ui->setup_players();
-
-	bgf::GameEngine<char> game(board, players, ui);
-	game.run();
-}
-
+using namespace std;
 void play_numerical() {
 	auto board = std::make_shared<NumericalBoard>();
 	auto ui = std::make_shared<NumericalConsoleUI>();
@@ -23,13 +14,22 @@ void play_numerical() {
 	game.run();
 }
 
+void play_obstacles() {
+	auto board = make_shared<obstaclesBoard>();
+	auto ui = make_shared<obstaclesBoardConsoleUI>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
 void coming_soon(const char* game_name) {
-	std::cout << "\n[" << game_name << "] This game will be available soon.\n";
+	cout << "\n[" << game_name << "] This game will be available soon.\n";
 }
 
 int main() {
 	while ( true ) {
-		std::cout << "\n========================================\n"
+		cout << "\n========================================\n"
 			<< "         FCAI Board Games Menu          \n"
 			<< "========================================\n"
 			<< "1.  SUS\n"
@@ -46,10 +46,10 @@ int main() {
 			<< "Choose a game: ";
 
 		int choice;
-		if ( !( std::cin >> choice ) ) {
-			std::cin.clear();
-			std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-			std::cout << "Invalid choice. Try again.\n";
+		if ( !( cin >> choice ) ) {
+			cin.clear();
+			cin.ignore(std::numeric_limits<streamsize>::max(), '\n');
+			cout << "Invalid choice. Try again.\n";
 			continue;
 		}
 
@@ -84,7 +84,7 @@ int main() {
 			play_numerical();
 			break;
 		case 10:
-			coming_soon("Group Game 2");
+			play_obstacles();
 			break;
 		default:
 			std::cout << "Invalid choice. Try again.\n";

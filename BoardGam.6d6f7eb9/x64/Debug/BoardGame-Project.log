@@ -1,10 +1,2 @@
 ﻿  main.cpp
-  obstcale.cpp
-C:\FCAI\OOP\A3\BoardGame-Project\obstcale.cpp(40,70): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
-C:\FCAI\OOP\A3\BoardGame-Project\obstcale.cpp(40,70): warning C4267:         with
-C:\FCAI\OOP\A3\BoardGame-Project\obstcale.cpp(40,70): warning C4267:         [
-C:\FCAI\OOP\A3\BoardGame-Project\obstcale.cpp(40,70): warning C4267:             _Ty=int
-C:\FCAI\OOP\A3\BoardGame-Project\obstcale.cpp(40,70): warning C4267:         ]
-  Generating Code...
-  LINK : C:\FCAI\OOP\A3\BoardGame-Project\x64\Debug\BoardGame-Project.exe not found or not built by the last incremental link; performing full link
-  BoardGame-Project.vcxproj -> C:\FCAI\OOP\A3\BoardGame-Project\x64\Debug\BoardGame-Project.exe
+  BoardGame-Project.vcxproj -> C:\Users\Asus\Source\Repos\BoardGame-Project\x64\Debug\BoardGame-Project.exe
