@@ -141,11 +141,13 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Numerical_Game.cpp" />
+    <ClCompile Include="obstcale.cpp" />
     <ClCompile Include="XO_Game.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BoardGame_Framework.h" />
     <ClInclude Include="Numerical_Game.h" />
+    <ClInclude Include="obstcale.h" />
     <ClInclude Include="XO_Game.h" />
   </ItemGroup>
   <ItemGroup>
