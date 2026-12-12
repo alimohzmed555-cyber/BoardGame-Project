@@ -1,6 +1,7 @@
 #include "BoardGame_Framework.h"
 #include "Numerical_Game.h"
 #include "obstcale.h"
+#include "TicTacToe4x4.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -25,6 +26,15 @@ void play_obstacles() {
 
 void coming_soon(const char* game_name) {
 	cout << "\n[" << game_name << "] This game will be available soon.\n";
+}
+
+void play_4x4() {
+	auto board = std::make_shared<Board4x4>();
+	auto ui = std::make_shared<ConsoleUI4x4>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
 }
 
 int main() {
@@ -75,7 +85,7 @@ int main() {
 			coming_soon("Diamond Tic-Tac-Toe");
 			break;
 		case 7:
-			coming_soon("4x4 Tic-Tac-Toe");
+			play_4x4();
 			break;
 		case 8:
 			coming_soon("Pyramid Tic-Tac-Toe");

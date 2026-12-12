@@ -1,2 +1,11 @@
 ﻿  main.cpp
-  BoardGame-Project.vcxproj -> C:\Users\Asus\Source\Repos\BoardGame-Project\x64\Debug\BoardGame-Project.exe
+  Numerical_Game.cpp
+  obstcale.cpp
+C:\Users\ammar\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+C:\Users\ammar\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         with
+C:\Users\ammar\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         [
+C:\Users\ammar\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:             _Ty=int
+C:\Users\ammar\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         ]
+  TicTacToe4x4.cpp
+  Generating Code...
+  BoardGame-Project.vcxproj -> C:\Users\ammar\source\repos\BoardGame-Project\x64\Debug\BoardGame-Project.exe
