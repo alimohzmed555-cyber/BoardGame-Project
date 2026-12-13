@@ -1,10 +1,10 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "c:\\users\\ammar\\source\\repos\\boardgame-project\\main.cpp",
+        "Source": "c:\\fcai\\oop\\a3\\boardgame-project\\main.cpp",
         "ProvidedModule": "",
         "Includes": [
-            "c:\\users\\ammar\\source\\repos\\boardgame-project\\boardgame_framework.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\boardgame_framework.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\array",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\yvals_core.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vcruntime.h",
@@ -144,9 +144,10 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vector",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\xbit_ops.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\string",
-            "c:\\users\\ammar\\source\\repos\\boardgame-project\\numerical_game.h",
-            "c:\\users\\ammar\\source\\repos\\boardgame-project\\obstcale.h",
-            "c:\\users\\ammar\\source\\repos\\boardgame-project\\tictactoe4x4.h"
+            "c:\\fcai\\oop\\a3\\boardgame-project\\numerical_game.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\obstcale.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\tictactoe4x4.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\sus.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

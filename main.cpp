@@ -2,10 +2,13 @@
 #include "Numerical_Game.h"
 #include "obstcale.h"
 #include "TicTacToe4x4.h"
+#include "SUS.h"
 #include <iostream>
 #include <limits>
 #include <memory>
+
 using namespace std;
+
 void play_numerical() {
 	auto board = std::make_shared<NumericalBoard>();
 	auto ui = std::make_shared<NumericalConsoleUI>();
@@ -24,8 +27,14 @@ void play_obstacles() {
 	game.run();
 }
 
-void coming_soon(const char* game_name) {
-	cout << "\n[" << game_name << "] This game will be available soon.\n";
+void Play_SUS() {
+	auto board = make_shared<SUSBoard>();
+	auto ui = make_shared<SUSConsoleUI>();
+	auto players = ui->setup_players();
+	board->set_players_name(players[ 0 ]->get_name(), players[ 1 ]->get_name());
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
 }
 
 void play_4x4() {
@@ -37,18 +46,21 @@ void play_4x4() {
 	game.run();
 }
 
+void coming_soon(const char* game_name) {
+	cout << "\n[" << game_name << "] This game will be available soon.\n";
+}
 int main() {
 	while ( true ) {
 		cout << "\n========================================\n"
 			<< "         FCAI Board Games Menu          \n"
 			<< "========================================\n"
-			<< "1.  SUS\n"
+			<< "1.  SUS (Available) \n"
 			<< "2.  Four-in-a-row\n"
 			<< "3.  5x5 Tic-Tac-Toe\n"
 			<< "4.  Word Tic-Tac-Toe\n"
 			<< "5.  Misere Tic-Tac-Toe\n"
 			<< "6.  Diamond Tic-Tac-Toe\n"
-			<< "7.  4x4 Tic-Tac-Toe\n"
+			<< "7.  4x4 Tic-Tac-Toe () (Available) \n"
 			<< "8.  Pyramid Tic-Tac-Toe\n"
 			<< "9.  Numerical Tic-Tac-Toe (Available)\n"
 			<< "10. Obstacles Tic-Tac-Toe (Available)\n"
@@ -67,7 +79,7 @@ int main() {
 
 		switch ( choice ) {
 		case 1:
-			coming_soon("SUS");
+			Play_SUS();
 			break;
 		case 2:
 			coming_soon("Four-in-a-row");
