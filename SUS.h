@@ -16,16 +16,32 @@ private:
 	string p1name;
 	string p2name;
 	int count_SUS() const;
+
 public:
 	SUSBoard();
 	bool update_board(const bgf::Move<char>& move) override;
 	bool is_win(const bgf::Player<char>& player) const override;
-	bool is_lose(const bgf::Player<char>& player) const;
+	bool is_lose(const bgf::Player<char>& player) const override;
 	bool is_draw(const bgf::Player<char>& player) const override;
 	vector<bgf::Move<char>> get_valid_moves(char symbol) const override;
 	int get_p1score() const;
 	int get_p2score() const;
 	void set_players_name(const string& first_name, const string& second_name);
+
+	unique_ptr<bgf::Board<char>> clone() const override;
+
+	vector<bgf::Move<char>> get_all_possible_moves() const;
+};
+
+class SUSSmartAIPlayer : public bgf::Player<char> {
+private:
+	int evaluate(const SUSBoard& simBoard, bool aiIsP1) const;
+	int minimax(SUSBoard& simBoard, int depth, int maxDepth,
+		bool isMaximizing, int alpha, int beta, bool aiIsP1) const;
+
+public:
+	SUSSmartAIPlayer(string name, char symbol);
+	optional<bgf::Move<char>> choose_move() override;
 };
 
 class SUSConsoleUI : public bgf::ConsoleUI<char> {

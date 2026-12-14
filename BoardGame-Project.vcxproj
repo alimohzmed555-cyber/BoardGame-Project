@@ -144,6 +144,8 @@
     <ClCompile Include="obstcale.cpp" />
     <ClCompile Include="SUS.cpp" />
     <ClCompile Include="TicTacToe4x4.cpp" />
+    <ClCompile Include="TicTacToe5x5.cpp" />
+    <ClCompile Include="word_TicTacToe.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BoardGame_Framework.h" />
@@ -151,6 +153,8 @@
     <ClInclude Include="obstcale.h" />
     <ClInclude Include="SUS.h" />
     <ClInclude Include="TicTacToe4x4.h" />
+    <ClInclude Include="TicTacToe5x5.h" />
+    <ClInclude Include="word_TicTacToe.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include=".editorconfig" />
