@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="FourInARow.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Numerical_Game.cpp" />
     <ClCompile Include="obstcale.cpp" />
@@ -149,6 +150,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BoardGame_Framework.h" />
+    <ClInclude Include="FourInARow.h" />
     <ClInclude Include="Numerical_Game.h" />
     <ClInclude Include="obstcale.h" />
     <ClInclude Include="SUS.h" />

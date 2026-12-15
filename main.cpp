@@ -3,6 +3,9 @@
 #include "obstcale.h"
 #include "TicTacToe4x4.h"
 #include "SUS.h"
+#include "FourInARow.h"
+#include "TicTacToe5x5.h"
+#include "Word_TicTacToe.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -37,6 +40,15 @@ void Play_SUS() {
 	game.run();
 }
 
+void Play_FourInARow() {
+	auto ui = make_shared<FourInARowConsoleUI>();
+	auto board = make_shared<FourInARowBoard>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
 void play_4x4() {
 	auto board = std::make_shared<Board4x4>();
 	auto ui = std::make_shared<ConsoleUI4x4>();
@@ -46,6 +58,25 @@ void play_4x4() {
 	game.run();
 }
 
+void Play_WordTicTacToe() {
+	auto ui = make_shared<WordConsoleUI>();
+	auto board = make_shared<WordTicTacToeBoard>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
+void Play_FivebyFive() {
+	auto ui = make_shared<FivebyFiveConsoleUI>();
+	auto board = make_shared<FivebyFiveTicTacToe>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
+
 void coming_soon(const char* game_name) {
 	cout << "\n[" << game_name << "] This game will be available soon.\n";
 }
@@ -54,16 +85,16 @@ int main() {
 		cout << "\n========================================\n"
 			<< "         FCAI Board Games Menu          \n"
 			<< "========================================\n"
-			<< "1.  SUS (Available) \n"
+			<< "1.  SUS\n"
 			<< "2.  Four-in-a-row\n"
 			<< "3.  5x5 Tic-Tac-Toe\n"
 			<< "4.  Word Tic-Tac-Toe\n"
-			<< "5.  Misere Tic-Tac-Toe\n"
-			<< "6.  Diamond Tic-Tac-Toe\n"
-			<< "7.  4x4 Tic-Tac-Toe () (Available) \n"
-			<< "8.  Pyramid Tic-Tac-Toe\n"
-			<< "9.  Numerical Tic-Tac-Toe (Available)\n"
-			<< "10. Obstacles Tic-Tac-Toe (Available)\n"
+			<< "5.  Misere Tic-Tac-Toe (Not Yet)\n"
+			<< "6.  Diamond Tic-Tac-Toe (Not Yet)\n"
+			<< "7.  4x4 Tic-Tac-Toe\n"
+			<< "8.  Pyramid Tic-Tac-Toe (Not Yet)\n"
+			<< "9.  Numerical Tic-Tac-Toe\n"
+			<< "10. Obstacles Tic-Tac-Toe\n"
 			<< "0.  Exit\n"
 			<< "Choose a game: ";
 
@@ -82,13 +113,13 @@ int main() {
 			Play_SUS();
 			break;
 		case 2:
-			coming_soon("Four-in-a-row");
+			Play_FourInARow();
 			break;
 		case 3:
-			coming_soon("5x5 Tic-Tac-Toe");
+			Play_FivebyFive();
 			break;
 		case 4:
-			coming_soon("Word Tic-Tac-Toe");
+			Play_WordTicTacToe();
 			break;
 		case 5:
 			coming_soon("Misere Tic-Tac-Toe");

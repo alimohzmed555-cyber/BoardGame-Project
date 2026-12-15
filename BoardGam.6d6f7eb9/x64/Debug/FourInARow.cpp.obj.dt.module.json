@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "BoardGam.6d6f7eb9\\x64\\Debug\\FourInARow.cpp.obj.dt.obj",
+            "outputs": [
+                "BoardGam.6d6f7eb9\\x64\\Debug\\FourInARow.cpp.obj.dt.module.json",
+                "BoardGam.6d6f7eb9\\x64\\Debug\\FourInARow.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

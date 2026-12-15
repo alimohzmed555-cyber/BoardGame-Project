@@ -13,8 +13,8 @@ private:
 	static constexpr char blank = ' ';
 	int p1score = 0;
 	int p2score = 0;
-	string p1name;
-	string p2name;
+	string p1name;									//To compare the active name in case of winning
+	string p2name;									//To compare the active name in case of winning
 	int count_SUS() const;
 
 public:

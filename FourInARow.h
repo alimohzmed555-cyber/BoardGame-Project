@@ -1,0 +1,49 @@
+#pragma once
+#include "BoardGame_Framework.h"
+#include <array>
+#include <memory>
+#include <optional>
+#include <string>
+#include <vector>
+
+using namespace :: std;
+
+class FourInARowBoard : public bgf::Board<char>
+{
+private:
+	static constexpr char blank = ' ';
+	static constexpr int ROWS = 6;
+	static constexpr int COLS = 7;
+	int lowest_empty_row(int col) const;
+	bool has_four_in_a_row(char sym) const;
+
+public:
+	FourInARowBoard();
+	bool update_board(const bgf::Move<char>& move) override;
+	bool is_win(const bgf::Player<char>& player) const override;
+	bool is_draw(const bgf::Player<char>& player) const override;
+
+	vector<bgf::Move<char>> get_valid_moves(char symbol) const override;
+	unique_ptr<bgf::Board<char>> clone() const override;
+};
+
+class FourInARowSmartAIPlayer : public bgf::Player<char> {
+private:
+	char opponent_symbol() const;
+	int evaluate_board(const FourInARowBoard& board, char ai_sym, char opp_sym, int depth) const;
+	int minimax(FourInARowBoard& sim_board, int depth, int max_depth,
+		bool is_maximizing, int alpha, int beta) const;
+
+public:
+	FourInARowSmartAIPlayer(string name, char symbol);
+	optional<bgf::Move<char>> choose_move() override;
+};
+
+class FourInARowConsoleUI : public bgf::ConsoleUI<char> {
+public:
+	FourInARowConsoleUI();
+	array<shared_ptr<bgf::Player<char>>, 2> setup_players() override;
+	optional<bgf::Move<char>> get_human_move(const bgf::Player<char>& player) override;
+};
+
+void Play_FourInARow();

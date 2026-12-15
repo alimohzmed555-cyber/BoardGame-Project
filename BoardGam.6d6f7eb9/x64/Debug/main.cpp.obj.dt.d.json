@@ -147,7 +147,10 @@
             "c:\\fcai\\oop\\a3\\boardgame-project\\numerical_game.h",
             "c:\\fcai\\oop\\a3\\boardgame-project\\obstcale.h",
             "c:\\fcai\\oop\\a3\\boardgame-project\\tictactoe4x4.h",
-            "c:\\fcai\\oop\\a3\\boardgame-project\\sus.h"
+            "c:\\fcai\\oop\\a3\\boardgame-project\\sus.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\fourinarow.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\tictactoe5x5.h",
+            "c:\\fcai\\oop\\a3\\boardgame-project\\word_tictactoe.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
