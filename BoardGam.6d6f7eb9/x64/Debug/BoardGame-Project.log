@@ -1,17 +1,1 @@
-﻿  Diamond_Game.cpp
-  FourInARow.cpp
-  main.cpp
-  Misere_Game.cpp
-  Numerical_Game.cpp
-  obstcale.cpp
-C:\Users\Asus\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
-C:\Users\Asus\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         with
-C:\Users\Asus\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         [
-C:\Users\Asus\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:             _Ty=int
-C:\Users\Asus\source\repos\BoardGame-Project\obstcale.cpp(41,64): warning C4267:         ]
-  SUS.cpp
-  TicTacToe4x4.cpp
-  TicTacToe5x5.cpp
-  word_TicTacToe.cpp
-  Generating Code...
-  BoardGame-Project.vcxproj -> C:\Users\Asus\Source\Repos\BoardGame-Project\x64\Debug\BoardGame-Project.exe
+﻿  BoardGame-Project.vcxproj -> C:\Users\ammar\source\repos\BoardGame-Project\x64\Debug\BoardGame-Project.exe

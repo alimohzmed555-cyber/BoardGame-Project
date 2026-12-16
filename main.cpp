@@ -2,6 +2,7 @@
 #include "Numerical_Game.h"
 #include "obstcale.h"
 #include "TicTacToe4x4.h"
+#include "PyramidTicTacToe.h"
 #include "SUS.h"
 #include "FourInARow.h"
 #include "TicTacToe5x5.h"
@@ -54,6 +55,15 @@ void Play_FourInARow() {
 void play_4x4() {
 	auto board = std::make_shared<Board4x4>();
 	auto ui = std::make_shared<ConsoleUI4x4>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
+void play_pyramid() {
+	auto board = std::make_shared<PyramidBoard>();
+	auto ui = std::make_shared<PyramidConsoleUI>();
 	auto players = ui->setup_players();
 
 	bgf::GameEngine<char> game(board, players, ui);
@@ -150,7 +160,7 @@ int main() {
 			play_4x4();
 			break;
 		case 8:
-			coming_soon("Pyramid Tic-Tac-Toe");
+			play_pyramid();
 			break;
 		case 9:
 			play_numerical();
