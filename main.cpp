@@ -6,6 +6,8 @@
 #include "FourInARow.h"
 #include "TicTacToe5x5.h"
 #include "Word_TicTacToe.h"
+#include "Misere_Game.h"
+#include "Diamond_Game.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -75,6 +77,23 @@ void Play_FivebyFive() {
 	bgf::GameEngine<char> game(board, players, ui);
 	game.run();
 }
+void play_misere() {
+	auto board = std::make_shared<MisereBoard>();
+	auto ui = std::make_shared<MisereConsoleUI>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
+void play_diamond() {
+	auto board = std::make_shared<DiamondBoard>();
+	auto ui = std::make_shared<DiamondConsoleUI>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
 
 
 void coming_soon(const char* game_name) {
@@ -89,8 +108,8 @@ int main() {
 			<< "2.  Four-in-a-row\n"
 			<< "3.  5x5 Tic-Tac-Toe\n"
 			<< "4.  Word Tic-Tac-Toe\n"
-			<< "5.  Misere Tic-Tac-Toe (Not Yet)\n"
-			<< "6.  Diamond Tic-Tac-Toe (Not Yet)\n"
+			<< "5.  Misere Tic-Tac-Toe \n"
+			<< "6.  Diamond Tic-Tac-Toe\n"
 			<< "7.  4x4 Tic-Tac-Toe\n"
 			<< "8.  Pyramid Tic-Tac-Toe (Not Yet)\n"
 			<< "9.  Numerical Tic-Tac-Toe\n"
@@ -122,10 +141,10 @@ int main() {
 			Play_WordTicTacToe();
 			break;
 		case 5:
-			coming_soon("Misere Tic-Tac-Toe");
+			play_misere();
 			break;
 		case 6:
-			coming_soon("Diamond Tic-Tac-Toe");
+			play_diamond();
 			break;
 		case 7:
 			play_4x4();
