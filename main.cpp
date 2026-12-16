@@ -9,6 +9,7 @@
 #include "Word_TicTacToe.h"
 #include "Misere_Game.h"
 #include "Diamond_Game.h"
+#include "Memory.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -105,6 +106,15 @@ void play_diamond() {
 	game.run();
 }
 
+void Play_Memory() {
+	auto ui = make_shared<MemoryConsoleUI>();
+	auto board = make_shared<MemoryBoard>();
+	auto players = ui->setup_players();
+
+	bgf::GameEngine<char> game(board, players, ui);
+	game.run();
+}
+
 
 void coming_soon(const char* game_name) {
 	cout << "\n[" << game_name << "] This game will be available soon.\n";
@@ -121,9 +131,10 @@ int main() {
 			<< "5.  Misere Tic-Tac-Toe \n"
 			<< "6.  Diamond Tic-Tac-Toe\n"
 			<< "7.  4x4 Tic-Tac-Toe\n"
-			<< "8.  Pyramid Tic-Tac-Toe (Not Yet)\n"
+			<< "8.  Pyramid Tic-Tac-Toe\n"
 			<< "9.  Numerical Tic-Tac-Toe\n"
 			<< "10. Obstacles Tic-Tac-Toe\n"
+			<< "11. Memory Tic-Tac-Toe\n"
 			<< "0.  Exit\n"
 			<< "Choose a game: ";
 
@@ -168,11 +179,13 @@ int main() {
 		case 10:
 			play_obstacles();
 			break;
+		case 11:
+			Play_Memory();
+			break;
 		default:
 			std::cout << "Invalid choice. Try again.\n";
 			break;
 		}
 	}
-
 	return 0;
 }

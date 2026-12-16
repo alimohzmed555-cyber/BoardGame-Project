@@ -142,6 +142,7 @@
     <ClCompile Include="Diamond_Game.cpp" />
     <ClCompile Include="FourInARow.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Memory.cpp" />
     <ClCompile Include="Misere_Game.cpp" />
     <ClCompile Include="Numerical_Game.cpp" />
     <ClCompile Include="obstcale.cpp" />
@@ -155,6 +156,7 @@
     <ClInclude Include="BoardGame_Framework.h" />
     <ClInclude Include="Diamond_Game.h" />
     <ClInclude Include="FourInARow.h" />
+    <ClInclude Include="Memory.h" />
     <ClInclude Include="Misere_Game.h" />
     <ClInclude Include="Numerical_Game.h" />
     <ClInclude Include="obstcale.h" />
